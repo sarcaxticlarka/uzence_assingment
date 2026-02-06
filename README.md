@@ -89,4 +89,4 @@ import DataGrid from '@/components/DataGrid/DataGrid';
 ```
 
 ---
-Developed by [Your Name/Team]
+
